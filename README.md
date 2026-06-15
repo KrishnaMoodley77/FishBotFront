@@ -1,0 +1,2 @@
+# FishBotFront
+Frontend for FishBot
