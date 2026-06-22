@@ -1,0 +1,13 @@
+<div class="container">
+  <h1>Voice Assistant</h1>
+  <div class="status">{{ statusMessage }}</div>
+  
+  <button 
+    class="mic-button" 
+    [class.recording]="isRecording" 
+    [class.processing]="isProcessing"
+    (click)="toggleRecording()" 
+    [disabled]="isProcessing">
+    {{ isRecording ? 'Stop' : 'Hold to Speak' }}
+  </button>
+</div>
