@@ -60,5 +60,5 @@ For more information on using the Angular CLI, including detailed command refere
 
 
 ## To Run
-
+cd frontend && 
 npm run electron:serve
